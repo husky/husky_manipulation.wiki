@@ -75,7 +75,7 @@ git clone https://github.com/frankaemika/franka_ros.git -b 0.10.1
 
 # Install ROS Dependencies
 cd ~/catkin_ws/
-rosdep --from-paths src --ignore-src -r -y
+rosdep --from-paths src --ignore-src -r -y --skip-keys libfranka
 
 # Catkin Make
 catkin_make
